@@ -1,0 +1,8 @@
+Week,Part of the engine,Code
+2,"Update equations, step-size bound",weekly-work/week2
+3,Network + backprop + gradient check,"models/neural_network.py, optimization/gradient_check.py"
+4,Core loop on benchmarks,"optimization/core_loop.py, benchmarks/problems.py"
+5,Saddle escape (noise injection),optimization/core_loop.py
+6,L1 proximal step (sparsity),optimization/proximal.py
+7,Consensus ADMM on 4 nodes,optimization/distributed_admm.py
+8,"Bayesian optimization of λ, ρ",optimization/bayesian_opt.py

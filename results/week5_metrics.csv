@@ -1,0 +1,7 @@
+Test,Method,Iterations,Final loss
+Small saddle,plain GD,133,4.1590342450796807e-13
+Small saddle,noise injection,137,-0.2499997990204713
+"Network, zero start",plain GD,1,1.0000000000000002
+"Network, zero start",noise injection,1000,0.08677507419012465
+"Network, normal start",plain GD,1000,0.10821779513361876
+"Network, normal start",noise injection,1000,0.10821779513361876

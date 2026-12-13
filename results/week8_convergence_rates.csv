@@ -1,0 +1,4 @@
+Method,Theory,Measured,Iterations / rounds
+"GD, quadratic","linear, factor ≤ 0.90",factor 0.900 per iteration,148
+"Consensus ADMM, convex linear model",converges (convex); linear if strongly convex,factor 0.902 per round,200
+"Consensus ADMM, network (non-convex)",no guarantee,r: 3.36 → 0.016 in 200 rounds,200
