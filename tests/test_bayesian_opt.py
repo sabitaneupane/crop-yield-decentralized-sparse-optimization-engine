@@ -26,6 +26,16 @@ def test_gp_is_unsure_far_from_the_data():
     assert std[1] > std[0]
 
 
+def test_expected_improvement_rewards_a_good_guess_and_uncertainty():
+    best = 0.0
+    mean = np.array([-1.0, 5.0, 0.0, 0.0])
+    std = np.array([0.01, 0.01, 1.0, 0.1])
+    ei = bayesian_opt.expected_improvement(mean, std, best)
+    assert abs(ei[0] - 1.0) < 1e-6        # sure to be 1 better than the best: EI = 1
+    assert ei[1] < 1e-12                   # sure to be worse: no improvement expected
+    assert ei[2] > ei[3]                   # same guess, more unsure: more worth trying (explore)
+
+
 def test_bayesian_optimization_finds_the_bowl_minimum():
     settings, scores = bayesian_opt.bayesian_optimization(bowl, [-1, -1], [1, 1], n_tries=25)
     assert scores.min() < 0.01

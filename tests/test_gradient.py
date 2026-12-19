@@ -6,7 +6,7 @@ import numpy as np
 
 from optimization import gradient_check
 from benchmarks import problems
-from models import neural_network
+from models import neural_network, linear_model
 
 # Small made-up data for the network test (no download needed)
 rng = np.random.default_rng(0)
@@ -40,6 +40,13 @@ def test_benchmark_gradients():
 def test_network_gradient():
     theta = neural_network.init_theta(seed=42)
     error, passed = gradient_check.check_gradient(network_loss, network_gradient, theta)
+    assert passed
+
+
+def test_linear_model_gradient():
+    theta = np.random.default_rng(1).normal(size=21)
+    error, passed = gradient_check.check_gradient(
+        lambda t: linear_model.loss_mse(t, X, y), lambda t: linear_model.gradient_mse(t, X, y), theta)
     assert passed
 
 

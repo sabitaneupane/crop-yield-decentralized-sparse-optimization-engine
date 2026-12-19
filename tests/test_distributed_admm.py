@@ -4,6 +4,7 @@ Small made-up data, so no download is needed.
 """
 
 import numpy as np
+import pytest
 
 from optimization import distributed_admm, proximal
 from models import linear_model, neural_network
@@ -63,6 +64,11 @@ def test_thread_and_process_give_the_same_answer_as_serial():
     process, h3 = run_linear("process", rounds=30)
     assert np.allclose(serial, thread)
     assert np.allclose(serial, process)
+
+
+def test_unknown_backend_is_rejected():
+    with pytest.raises(ValueError):
+        run_linear("gpu", rounds=1)
 
 
 def test_tolerance_stops_early():

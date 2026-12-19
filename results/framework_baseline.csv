@@ -1,0 +1,2 @@
+Method,Epochs run,Training time (s),Test MSE,Test RMSE,Test MAE,Test R2,Test MSE (standardized)
+"Keras model.fit (Adam, default settings)",16,6.162845134735107,0.2800148763294807,0.5291643188362956,0.4246780828778514,0.9023518726077034,0.09614440167022624

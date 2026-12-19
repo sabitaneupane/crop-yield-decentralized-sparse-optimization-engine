@@ -1,0 +1,21 @@
+Input,Validation MSE rise
+Rainfall_mm,1.1078527541780452
+Fertilizer_Used,0.38811016104094265
+Irrigation_Used,0.21417565812284037
+Temperature_Celsius,0.009947504097745877
+Soil_Type_Sandy,0.00011670878736859402
+Soil_Type_Silt,0.0
+Weather_Condition_Rainy,0.0
+Crop_Wheat,0.0
+Crop_Soybean,0.0
+Crop_Rice,0.0
+Crop_Maize,0.0
+Crop_Cotton,0.0
+Soil_Type_Peaty,0.0
+Soil_Type_Loam,0.0
+Soil_Type_Clay,0.0
+Region_West,0.0
+Region_South,0.0
+Region_North,0.0
+Days_to_Harvest,0.0
+Weather_Condition_Sunny,0.0

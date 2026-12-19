@@ -13,5 +13,13 @@ venv/
 # macOS
 .DS_Store
 
+# LaTeX build files (paper/main.pdf itself is kept)
+paper/*.aux
+paper/*.log
+paper/*.out
+paper/*.bbl
+paper/*.blg
+paper/*.synctex.gz
+
 # Dataset (93 MB): kept locally, downloaded from Hugging Face when missing
 data/crop_yield.csv
